@@ -1,0 +1,44 @@
+
+######## cenet_icews18 (alpha=0.1): N=49545 E=23033  (scores loaded 195s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      2946 |   0.495  0.018   0.496±0.010 |   0.900  0.011   0.902±0.006
+few       3401 |   0.857  0.012   0.853±0.008 |   0.908  0.010   0.901±0.009
+warm     18426 |   0.972  0.002   0.972±0.001 |   0.900  0.004   0.900±0.003
+all      24773 |   0.900  0.004   0.899±0.003 |   0.901  0.004   0.900±0.003
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare         1832      13341   (57.9%)
+  few          1423      11192   (48.6%)
+  warm          921       8037   (34.9%)
+  all          1098       9100   (39.5%)
+
+Rare entities = 84.8% of vocab; unseen = 34.9% of rare entities and 25.1% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      3241  0.472  0.896
+  few       3476  0.833  0.877
+  warm     19563  0.966  0.881
+  all      26280  0.887  0.882
+[saved final_results/camera_ready_cenet_icews18.json, 212s]
+
+######## karmac_icews18 (alpha=0.1): N=49545 E=23033  (scores loaded 207s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      2946 |   0.640  0.017   0.633±0.008 |   0.907  0.011   0.898±0.008
+few       3401 |   0.797  0.014   0.792±0.005 |   0.900  0.010   0.902±0.005
+warm     18426 |   0.965  0.003   0.962±0.002 |   0.905  0.004   0.902±0.003
+all      24773 |   0.903  0.004   0.899±0.002 |   0.904  0.004   0.901±0.002
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare         8265      17378   (75.4%)
+  few          7121      16860   (73.2%)
+  warm         5683      16028   (69.6%)
+  all          6188      16303   (70.8%)
+
+Rare entities = 84.8% of vocab; unseen = 34.9% of rare entities and 25.1% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      3241  0.598  0.882
+  few       3476  0.765  0.890
+  warm     19563  0.952  0.873
+  all      26280  0.883  0.876
+[saved final_results/camera_ready_karmac_icews18.json, 214s]

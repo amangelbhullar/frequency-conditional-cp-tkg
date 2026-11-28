@@ -1,0 +1,126 @@
+
+######## copy_gdelt (alpha=0.05): N=305241 E=7691  (scores loaded 6s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      1389 |   0.111  0.017   0.106±0.009 |   0.951  0.011   0.950±0.007
+few       2762 |   0.364  0.018   0.362±0.007 |   0.961  0.007   0.951±0.005
+warm    148470 |   0.970  0.001   0.969±0.001 |   0.951  0.001   0.951±0.001
+all     152621 |   0.951  0.001   0.950±0.001 |   0.951  0.001   0.951±0.001
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare          840       5642   (73.4%)
+  few           857       5661   (73.6%)
+  warm          858       5673   (73.8%)
+  all           858       5673   (73.8%)
+
+Rare entities = 59.9% of vocab; unseen = 28.9% of rare entities and 19.3% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      1538  0.111  0.953
+  few       3244  0.359  0.942
+  warm    175517  0.969  0.949
+  all     180299  0.951  0.949
+
+######## copy_icews18 (alpha=0.05): N=49545 E=23033  (scores loaded 3s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      2946 |   0.650  0.017   0.644±0.014 |   0.953  0.008   0.952±0.007
+few       3401 |   0.959  0.007   0.960±0.003 |   0.947  0.008   0.951±0.005
+warm     18426 |   0.998  0.001   0.998±0.000 |   0.957  0.003   0.951±0.003
+all      24773 |   0.951  0.003   0.950±0.002 |   0.955  0.003   0.951±0.003
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare         5362      15605   (67.8%)
+  few          5246      15666   (68.0%)
+  warm         5145      15760   (68.4%)
+  all          5184      15729   (68.3%)
+
+Rare entities = 84.8% of vocab; unseen = 34.9% of rare entities and 25.1% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      3241  0.633  0.944
+  few       3476  0.951  0.934
+  warm     19563  0.998  0.943
+  all      26280  0.947  0.942
+
+######## copy_wiki (alpha=0.05): N=63110 E=12555  (scores loaded 5s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      9921 |   0.860  0.007   0.854±0.004 |   0.950  0.004   0.950±0.003
+few       4695 |   0.985  0.003   0.985±0.001 |   0.958  0.006   0.954±0.004
+warm     16939 |   0.998  0.001   0.998±0.000 |   0.949  0.003   0.950±0.002
+all      31555 |   0.953  0.002   0.951±0.001 |   0.950  0.002   0.951±0.001
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare         6609       7683   (61.2%)
+  few          6575       7668   (61.1%)
+  warm         7431       8251   (65.7%)
+  all          7045       7986   (63.6%)
+
+Rare entities = 87.1% of vocab; unseen = 79.3% of rare entities and 56.8% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      8875  0.855  0.963
+  few       3721  0.983  0.951
+  warm     15832  0.997  0.948
+  all      28428  0.951  0.953
+
+######## copy_gdelt (alpha=0.2): N=305241 E=7691  (scores loaded 5s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      1389 |   0.028  0.009   0.028±0.003 |   0.801  0.021   0.799±0.013
+few       2762 |   0.131  0.013   0.129±0.005 |   0.796  0.015   0.803±0.008
+warm    148470 |   0.821  0.002   0.821±0.001 |   0.804  0.002   0.802±0.002
+all     152621 |   0.801  0.002   0.801±0.001 |   0.804  0.002   0.802±0.002
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare          213       3552   (46.2%)
+  few           218       3537   (46.0%)
+  warm          219       3534   (45.9%)
+  all           219       3534   (46.0%)
+
+Rare entities = 59.9% of vocab; unseen = 28.9% of rare entities and 19.3% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      1538  0.032  0.791
+  few       3244  0.118  0.804
+  warm    175517  0.819  0.799
+  all     180299  0.800  0.799
+
+######## copy_icews18 (alpha=0.2): N=49545 E=23033  (scores loaded 3s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      2946 |   0.194  0.014   0.199±0.007 |   0.807  0.014   0.802±0.011
+few       3401 |   0.635  0.016   0.630±0.009 |   0.797  0.014   0.804±0.015
+warm     18426 |   0.931  0.004   0.928±0.003 |   0.805  0.006   0.801±0.004
+all      24773 |   0.803  0.005   0.800±0.004 |   0.804  0.005   0.802±0.003
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare          221       8348   (36.2%)
+  few           240       8201   (35.6%)
+  warm          245       7913   (34.4%)
+  all           242       8004   (34.8%)
+
+Rare entities = 84.8% of vocab; unseen = 34.9% of rare entities and 25.1% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      3241  0.182  0.803
+  few       3476  0.608  0.774
+  warm     19563  0.916  0.775
+  all      26280  0.785  0.779
+
+######## copy_wiki (alpha=0.2): N=63110 E=12555  (scores loaded 5s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      9921 |   0.407  0.010   0.398±0.010 |   0.814  0.008   0.811±0.002
+few       4695 |   0.958  0.006   0.954±0.003 |   0.822  0.011   0.808±0.009
+warm     16939 |   0.997  0.001   0.997±0.000 |   0.804  0.006   0.803±0.006
+all      31555 |   0.806  0.004   0.802±0.004 |   0.810  0.004   0.806±0.004
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare         1427       5866   (46.7%)
+  few          1429       5761   (45.9%)
+  warm         1530       6846   (54.5%)
+  all          1483       6376   (50.8%)
+
+Rare entities = 87.1% of vocab; unseen = 79.3% of rare entities and 56.8% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      8875  0.313  0.806
+  few       3721  0.931  0.817
+  warm     15832  0.993  0.785
+  all      28428  0.773  0.796

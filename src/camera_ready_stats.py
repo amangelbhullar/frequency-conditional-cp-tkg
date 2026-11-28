@@ -4,7 +4,8 @@ Per group (rare <10, few [10,50), warm >=50): eval n, coverage (std / Mondrian),
 sizes averaged by answer group, % unseen, chronological-split coverage."""
 import sys, json, math, time
 import numpy as np
-A = 0.1
+import os
+A = float(os.environ.get('ALPHA', '0.1'))
 NAMES = ["rare", "few", "warm"]
 SEEDS = [42] + list(range(1, 10))
 CH = 1024
@@ -42,7 +43,7 @@ def run(prefix):
         r = np.asarray(P[i:i+CH], dtype=np.float64)
         s[i:i+CH] = 1.0 - r[np.arange(len(r)), y[i:i+CH]]
     g = grp(ef[y]); eg = grp(ef)
-    print(f"\n######## {name}: N={N} E={E}  (scores loaded {time.time()-t0:.0f}s)")
+    print(f"\n######## {name} (alpha={A}): N={N} E={E}  (scores loaded {time.time()-t0:.0f}s)")
 
     # 10 random splits
     per = [cov_by_group(s, g, ev, *thr(s, g, cal)) for cal, ev in (legacy_split(N, sd) for sd in SEEDS)]
@@ -89,7 +90,7 @@ def run(prefix):
             print(f"  {nm:6s} {ch[nm]['n']:7d} {ch[nm]['std']:6.3f} {ch[nm]['mon']:6.3f}")
     else:
         print("\n(no ts in meta: chronological split skipped)")
-    json.dump(res, open(f"results/camera_ready_{name}.json", "w"), indent=1, default=float)
-    print(f"[saved results/camera_ready_{name}.json, {time.time()-t0:.0f}s]")
+    json.dump(res, open(f"final_results/camera_ready_{name}" + ("" if A == 0.1 else f"_a{A}") + ".json", "w"), indent=1, default=float)
+    print(f"[saved final_results/camera_ready_{name}.json, {time.time()-t0:.0f}s]")
 
 for p in sys.argv[1:]: run(p)
