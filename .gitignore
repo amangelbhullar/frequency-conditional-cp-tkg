@@ -1,0 +1,6 @@
+scores/
+data/
+*.npy
+*.npz
+__pycache__/
+*.pyc

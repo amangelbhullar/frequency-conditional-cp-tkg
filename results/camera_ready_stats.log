@@ -1,0 +1,66 @@
+
+######## copy_gdelt: N=305241 E=7691  (scores loaded 5s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      1389 |   0.061  0.013   0.061±0.005 |   0.911  0.015   0.900±0.016
+few       2762 |   0.236  0.016   0.236±0.006 |   0.903  0.011   0.899±0.006
+warm    148470 |   0.921  0.001   0.922±0.001 |   0.900  0.002   0.901±0.001
+all     152621 |   0.901  0.001   0.901±0.001 |   0.900  0.002   0.901±0.001
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare          460       4746   (61.7%)
+  few           471       4755   (61.8%)
+  warm          472       4760   (61.9%)
+  all           472       4760   (61.9%)
+
+Rare entities = 59.9% of vocab; unseen = 28.9% of rare entities and 19.3% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      1538  0.070  0.900
+  few       3244  0.221  0.900
+  warm    175517  0.921  0.900
+  all     180299  0.901  0.900
+[saved final_results/camera_ready_copy_gdelt.json, 19s]
+
+######## copy_icews18: N=49545 E=23033  (scores loaded 3s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      2946 |   0.404  0.018   0.401±0.009 |   0.909  0.010   0.902±0.010
+few       3401 |   0.865  0.011   0.862±0.008 |   0.899  0.010   0.900±0.007
+warm     18426 |   0.989  0.002   0.988±0.001 |   0.903  0.004   0.901±0.002
+all      24773 |   0.902  0.004   0.900±0.003 |   0.903  0.004   0.901±0.003
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare         1227      12451   (54.1%)
+  few          1242      12435   (54.0%)
+  warm         1225      12359   (53.7%)
+  all          1227      12380   (53.7%)
+
+Rare entities = 84.8% of vocab; unseen = 34.9% of rare entities and 25.1% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      3241  0.378  0.894
+  few       3476  0.836  0.883
+  warm     19563  0.985  0.884
+  all      26280  0.890  0.885
+[saved final_results/camera_ready_copy_icews18.json, 11s]
+
+######## copy_wiki: N=63110 E=12555  (scores loaded 5s)
+group   n_eval | std s42     hw    mean±sd(10) | mon s42     hw    mean±sd(10)
+rare      9921 |   0.713  0.009   0.697±0.010 |   0.901  0.006   0.902±0.002
+few       4695 |   0.983  0.004   0.982±0.001 |   0.912  0.008   0.904±0.007
+warm     16939 |   0.998  0.001   0.998±0.000 |   0.900  0.005   0.900±0.004
+all      31555 |   0.906  0.003   0.901±0.003 |   0.902  0.003   0.901±0.003
+
+Candidate-wise set size (seed 42), by ANSWER group:   std        mondrian   (% of |E|)
+  rare         5168       6607   (52.6%)
+  few          4920       6611   (52.7%)
+  warm         6796       7252   (57.8%)
+  all          6005       6954   (55.4%)
+
+Rare entities = 87.1% of vocab; unseen = 79.3% of rare entities and 56.8% of rare-answer queries
+
+Chronological (cal = first half of timestamps):  group  n   std   mondrian
+  rare      8875  0.675  0.915
+  few       3721  0.981  0.901
+  warm     15832  0.997  0.891
+  all      28428  0.894  0.900
+[saved final_results/camera_ready_copy_wiki.json, 13s]
