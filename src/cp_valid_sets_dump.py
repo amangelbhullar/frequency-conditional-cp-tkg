@@ -1,12 +1,12 @@
 """Recompute CP with VALID candidate-wise Mondrian sets. Same models, seed-42 split, buckets as
 conformal_copy_scores.py (ICEWS18, GDELT) and conformal_experiment/mondrian.py (WIKI)."""
-import sys, os, json, math
+import os, sys, os, json, math
 from collections import Counter
 import numpy as np
 import torch
 import torch.nn.functional as F
 
-sys.path.insert(0, '/storage/bhull113/synth_tkg')
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from synth_tkg.data.loader import load_from_files
 
 device = torch.device('cuda:0')
